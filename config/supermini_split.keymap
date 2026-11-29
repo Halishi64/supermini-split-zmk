@@ -81,11 +81,11 @@
             >;
         };
 
-        /* Layer 2: Navigation, Media, Screenshot, and Clean Left Mods */
+        /* Layer 2: Navigation, Media, Screenshot, Layout Switch (E=RU, R=US, T=UA), and Clean Left Mods */
         nav_layer {
             bindings = <
-/* Left half: Clean mods & PrintScreen */                                    /* Right half: MicMute (F20), Vim arrows (HJKL) & vertical media pairs */
-&none       &none      &none       &none       &none                         &kp F20     &kp C_BRI_UP &kp C_VOL_UP &kp C_NEXT  &kp C_MUTE
+/* Left half: RU(E), US(R), UA(T) + Clean mods & PrintScreen */              /* Right half: MicMute (F20), Vim arrows (HJKL) & vertical media pairs */
+&none       &none      &kp F16     &kp F14     &kp F15                       &kp F20     &kp C_BRI_UP &kp C_VOL_UP &kp C_NEXT  &kp C_MUTE
 &kp LGUI    &kp LALT   &kp LCTRL   &kp LSHFT   &none                         &kp LEFT    &kp DOWN     &kp UP       &kp RIGHT   &none
 &none       &none      &none       &kp PSCRN   &none                         &none       &kp C_BRI_DN &kp C_VOL_DN &kp C_PREV  &kp C_PP
             /* Left thumb cluster */                                         /* Right thumb cluster */
